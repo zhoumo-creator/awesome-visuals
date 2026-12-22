@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="__LANG__">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Awesome Visuals · Prompts &amp; Claude Skills</title>
@@ -19,7 +19,10 @@ aside{color:#615d68;font-size:14px;padding:22px 0}
 @media(max-width:730px){main{padding:24px 0;width:90%}article{display:flex;flex-direction:column;gap:20px;align-items:stretch;padding:24px 0}footer{gap:10px}header span{font-size:11px}}
 
 nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.intro{margin:19px 0 0;max-width:48em;font-size:16px}
+.bar{margin-top:18px;display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:10px;flex-direction:row-reverse}
+.intro{max-width:46em;font-size:16px}
+.language{font-size:14px;white-space:nowrap}
+@media(max-width:620px){.bar{flex-direction:column}}
 .intro summary{font-weight:600;color:#292550}
 .intro p{line-height:1.8;margin-top:10px}
 .intro strong{color:#1b1923}
@@ -37,10 +40,11 @@ article{scroll-margin-top:12px}.prompt{font-size:15px;margin:12px 0 15px}
 </style>
 <main>
 <header><h1>Awesome Visuals<i>.</i></h1><span>PROMPTS &amp; CLAUDE SKILLS</span></header>
-<details class="intro"><summary>为什么做 Awesome Visuals？</summary>__INTRO__</details>
-<nav aria-label="按用途筛选">__FILTERS__<a href="skills/visual-breakdown/SKILL.md">视觉拆解 Skill ↗</a></nav>
+<div class="bar"><div class="language">__SWITCH__</div>
+<details class="intro"><summary>__ABOUT__</summary>__INTRO__</details></div>
+<nav aria-label="__FILTER__">__FILTERS__<a href="skills/visual-breakdown/__SKILL_FILE__">__SKILL__ ↗</a></nav>
 __CASES__
-<aside>选一个场景，复制 Prompt，换掉方括号里的内容。点图可看大图。</aside>
+<aside>__TIP__</aside>
 </main>
 <script>
 const filters=document.querySelectorAll('nav button');
@@ -49,9 +53,10 @@ filters.forEach(btn=>btn.onclick=()=>{
  document.querySelectorAll('article').forEach(a=>a.hidden=!!btn.dataset.scene && a.dataset.scene!==btn.dataset.scene);
 });
 document.querySelectorAll('article button').forEach(btn=>btn.onclick=async()=>{
+ const original=btn.dataset.original ||= btn.textContent;
  const el=btn.closest('section').querySelector('.prompt');
- try{await navigator.clipboard.writeText(el.textContent);btn.textContent='已复制 ✓'}
- catch{const sel=getSelection();sel.selectAllChildren(el);btn.textContent='已选中，请手动复制'}
- setTimeout(()=>btn.textContent='复制 Prompt',2200)
+ try{await navigator.clipboard.writeText(el.textContent);btn.textContent='__COPIED__'}
+ catch{const sel=getSelection();sel.selectAllChildren(el);btn.textContent='__SELECTED__'}
+ setTimeout(()=>btn.textContent=original,2200)
 })
 </script></html>

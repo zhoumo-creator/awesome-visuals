@@ -1,11 +1,11 @@
-**希望 AI 让大家的收藏不再吃灰！**
+**Let’s use AI to keep our bookmarks from gathering dust.**
 
-如果你和我一样，想把网页和产品做得更好，欢迎来 **Awesome Visuals** 👋
+If you’re like me and want to build better websites and products, welcome to **Awesome Visuals** 👋
 
-这里也欢迎想做一份漂亮的 PPT、创作一支独树一帜的视频，或是用画面讲好一个故事的你。我做这个仓库，是想让我们下次打开空白画布时，知道怎么把收藏过的灵感用起来。
+Maybe you’re designing a beautiful slide deck, making a video with a look all its own, or figuring out how to tell a story with pictures. I started this project for that moment when you’re staring at a blank canvas with a whole folder of ideas you love. How do you actually use one?
 
-有时候，让我收藏一整条视频的，只有一秒。片头的字一出来，画面忽然停了一拍。我会忍不住倒回去看。要是把这一拍用在产品演示里，能不能让人刚好看清最关键的那一步？
+Sometimes I save an entire video for a single second. The title lands, everything pauses for a beat, and I rewind. Could I borrow that pause for a product demo so people catch the one step that matters?
 
-**我偏爱动感和复古，也喜欢一切让我眼前一亮的画面。** 一行像要跳出画框的字，旧杂志封面上细细的印刷颗粒，或是两种我从没想过能搭在一起的亮色。
+**I love motion, retro design, and anything that makes me look twice.** Type that seems to leap off the page. The grain on an old magazine cover. Two bright colors I’d never think to put together.
 
-我把这些细节拆成能直接用的 **Prompt**，尽量让两个版本只差一处，方便你看清效果。挑个场景，复制提示词，把方括号里的内容换成自己的。也可以用 [Claude Skill](skills/visual-breakdown/SKILL.md) 拆解你收藏的图片和视频。
+I turn those details into **prompts** you can try. Where possible, I put two versions side by side and change just one thing so you can see what it does. Pick an example, copy the prompt, and swap in your own words where you see brackets. You can also use the [Claude Skill](../skills/visual-breakdown/SKILL.md) to break down an image or video you’ve saved.

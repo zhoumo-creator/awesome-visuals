@@ -1,11 +1,13 @@
-# 按场景找 Prompt
+# Browse prompts by use case
 
-[回首页](../README.md)
+**English** · [简体中文](README.zh-CN.md)
 
-## 文章封面
+[Home](../README.md)
 
-- [001 · 给亮色插画加一道蓝色硬阴影](001-bloom/README.md)　SVG · 4∶3 · 代码演示 · Prompt 待试
+## Article cover
 
-## 视频开场
+- [001 · Lift a flower off the page with a blue shadow](001-bloom/README.md)　SVG · 4∶3 · Code demo · Prompt untested
 
-- [002 · 让片头停一秒，再收回标题](002-hello/README.md)　HTML 动画 · 3 秒 · 代码演示 · Prompt 待试
+## Video intro
+
+- [002 · Give the title a second to land](002-hello/README.md)　HTML animation · 3 s · Code demo · Prompt untested

@@ -1,22 +1,24 @@
 ---
 name: visual-breakdown
-description: Turn a supplied image or video segment and the user's taste notes into a reusable visual prompt with a concrete use case and visible success criteria. 用于拆解参考图、封面、片头和转场，保留用户指定的局部效果。
+description: Turn a reference image or video clip and the user's taste notes into a reusable prompt for a specific use case, with a visible result the user can check.
 ---
 
-# 从画面提炼可复用的 Prompt
+# Turn a visual reference into a prompt
 
-先看用户指定的画面、页码或片段，问自己使用者要保留哪一处。若素材读不到，说明目前能看到什么。只有文字描述时可以据此起草，明确标明依据。静帧无法证明动作、镜头或节奏。
+**English** · [简体中文](SKILL.zh-CN.md)
 
-## 提取最有用的约束
+Start with the page, frame, or time range the user picked. Identify the detail they want to keep. If you only have a written description, say so. A still image alone cannot establish camera movement, timing, or rhythm.
 
-- **图片**　找第一眼落点、文字与主体的位置、留白、图层遮挡和色彩关系。把「有冲击力」翻译成一两个可操作的画面条件。
-- **视频**　按时间写清起始画面、发生变化的元素、保持不动的元素、停顿与结束状态。时间估算要标明。用户只喜欢某一段时，围绕那一段写。
-- **偏好**　原话单独保留。用户只提停顿，就把颜色设为可替换项。用户没说喜欢哪点时，写「观察到的手法」，不要代写用户感受。
+## Decide what to preserve
 
-## 交付
+- **Images** — Find the first thing your eye lands on. Look at the spacing, overlap, color relationships, and placement of type and subject. Translate an impression like “bold” into one or two visible constraints.
+- **Video** — Describe the opening frame, what moves, what stays still, any pauses, and the end state. Mark estimated timings. Focus on the requested moment.
+- **Personal taste** — Keep the user's own words separate from your observations. If they only mention a pause, leave the colors adjustable. If they give no reason for saving a reference, describe what you see without guessing their preferences.
 
-先用一行说清「用在什么场景，能看到什么效果」。再给一段可复制的 Prompt，包含交付格式、尺寸或时长、关键约束和方括号变量。优先匹配用户要使用的工具。最后给一条肉眼能判断的验收方法。
+## Deliver the prompt
 
-注明提示词是作者原文、根据参考反写，还是自行编写。缺少真实运行记录时标待试。仅有参考图时不得称其为提示词生成结果。用户需要二次创作时，保留指定手法，换用新主题和自己的素材。
+Use the user's language unless they request another. Open with one sentence about where the effect works and what the viewer will see. Give a copyable prompt for the chosen tool, including output format, dimensions or duration, key constraints, and [replaceable details]. Finish with one visible check.
 
-只做拆解时直接返回内容。用户要求归档时遵守目标仓库的维护约定。
+Distinguish the creator's original prompt from one inferred from a reference or written from scratch. Mark untested prompts as such. Keep reference material separate from actual generated results. When adapting an idea, apply the chosen technique to a new subject using the user's own material.
+
+For analysis alone, return the result directly. For archiving, follow the target repository's maintenance instructions.

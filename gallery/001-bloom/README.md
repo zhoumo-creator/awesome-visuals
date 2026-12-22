@@ -1,21 +1,27 @@
-# 001 · 文章封面 · 给亮色插画加一道蓝色硬阴影
+# 001 · Article cover · Lift a flower off the page with a blue shadow
 
-花朵位置不变，蓝色边缘让花瓣从纸面上浮起来。　**SVG · 4∶3**
+**English** · [简体中文](README.zh-CN.md)
 
-| 无阴影 | 蓝色硬阴影 |
+The flower stays put. A crisp blue edge makes it look like a paper cutout.　**SVG · 4∶3**
+
+| No shadow | Hard blue shadow |
 | --- | --- |
-| [![无阴影](flat.png)](flat.png) | [![蓝色硬阴影](cover.png)](cover.png) |
+| [![No shadow](flat.png)](flat.png) | [![Hard blue shadow](cover.png)](cover.png) |
 
 ```text
-请生成一张 1200×900 的 SVG 封面。奶油色底，左上放粗黑大标题 [Bloom!]。右下画一朵超出画面的粉色花，花后叠一层向右下错开的蓝色硬阴影。保留左下留白，确保标题完整可读。
+Create a 1200 × 900 SVG cover with a cream background.
+Set [Bloom!] in large, bold black type at the top left.
+Draw a pink flower at the bottom right, cropped by the frame.
+Place a solid blue copy behind it, offset down and to the right, with no blur.
+Keep the bottom left open and the full title legible.
 ```
 
-把 [Bloom!] 换成短标题，如「周末实验」。
+Replace [Bloom!] with a short title like “Weekend Lab.”
 
-Awesome Visuals · 根据画面反写 · 代码演示 · Prompt 待试
+Awesome Visuals · Prompt written from the example · Code demo · Prompt untested
 
-## 改法与验收
+## Customize and check
 
-在 SVG 里隐藏蓝色花朵副本即可得到左图。对照手机缩略图，标题应完整可读，花瓣下缘有清晰的蓝色轮廓。
+Hide the blue copy of the flower in the SVG to get the version on the left. At thumbnail size, check that you can still read the title and see the blue edge under the petals.
 
-[SVG 源文件](cover.svg) · [全部场景](../README.md) · [回首页](../../README.md)
+[SVG source](cover.svg) · [All examples](../README.md) · [Home](../../README.md)

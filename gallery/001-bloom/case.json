@@ -1,21 +1,39 @@
 {
-  "scene": "文章封面",
-  "title": "给亮色插画加一道蓝色硬阴影",
-  "effect": "花朵位置不变，蓝色边缘让花瓣从纸面上浮起来。",
-  "format": "SVG · 4∶3",
   "before": "flat.png",
-  "before_label": "无阴影",
   "preview": "cover.png",
-  "label": "蓝色硬阴影",
-  "prompt": "请生成一张 1200×900 的 SVG 封面。奶油色底，左上放粗黑大标题 [Bloom!]。右下画一朵超出画面的粉色花，花后叠一层向右下错开的蓝色硬阴影。保留左下留白，确保标题完整可读。",
-  "replace": "把 [Bloom!] 换成短标题，如「周末实验」。",
   "author": "Awesome Visuals",
   "source": "",
-  "origin": "根据画面反写",
-  "status": "代码演示 · Prompt 待试",
-  "links": {
-    "SVG 源文件": "cover.svg"
-  },
   "featured": true,
-  "notes": "在 SVG 里隐藏蓝色花朵副本即可得到左图。对照手机缩略图，标题应完整可读，花瓣下缘有清晰的蓝色轮廓。"
+  "en": {
+    "scene": "Article cover",
+    "title": "Lift a flower off the page with a blue shadow",
+    "effect": "The flower stays put. A crisp blue edge makes it look like a paper cutout.",
+    "format": "SVG · 4∶3",
+    "before_label": "No shadow",
+    "label": "Hard blue shadow",
+    "prompt": "Create a 1200 × 900 SVG cover with a cream background.\nSet [Bloom!] in large, bold black type at the top left.\nDraw a pink flower at the bottom right, cropped by the frame.\nPlace a solid blue copy behind it, offset down and to the right, with no blur.\nKeep the bottom left open and the full title legible.",
+    "replace": "Replace [Bloom!] with a short title like “Weekend Lab.”",
+    "origin": "Prompt written from the example",
+    "status": "Code demo · Prompt untested",
+    "links": {
+      "SVG source": "cover.svg"
+    },
+    "notes": "Hide the blue copy of the flower in the SVG to get the version on the left. At thumbnail size, check that you can still read the title and see the blue edge under the petals."
+  },
+  "zh-CN": {
+    "scene": "文章封面",
+    "title": "给亮色插画加一道蓝色硬阴影",
+    "effect": "花朵位置不变，蓝色边缘让花瓣从纸面上浮起来。",
+    "format": "SVG · 4∶3",
+    "before_label": "无阴影",
+    "label": "蓝色硬阴影",
+    "prompt": "请生成一张 1200×900 的 SVG 封面。奶油色底，左上放粗黑大标题 [Bloom!]。右下画一朵超出画面的粉色花，花后叠一层向右下错开的蓝色硬阴影。保留左下留白，确保标题完整可读。",
+    "replace": "把 [Bloom!] 换成短标题，如「周末实验」。",
+    "origin": "根据画面反写",
+    "status": "代码演示 · Prompt 待试",
+    "links": {
+      "SVG 源文件": "cover.svg"
+    },
+    "notes": "在 SVG 里隐藏蓝色花朵副本即可得到左图。对照手机缩略图，标题应完整可读，花瓣下缘有清晰的蓝色轮廓。"
+  }
 }

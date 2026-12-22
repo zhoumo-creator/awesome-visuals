@@ -1,21 +1,28 @@
-# 002 · 视频开场 · 让片头停一秒，再收回标题
+# 002 · Video intro · Give the title a second to land
 
-三秒里留出一秒读标题，适合片头和章节切换。　**HTML 动画 · 3 秒**
+**English** · [简体中文](README.zh-CN.md)
 
-| 连续开合 | 停留约 1 秒 |
+A one-second pause gives viewers time to read a short title in a three-second intro.　**HTML animation · 3 s**
+
+| Continuous motion | One-second pause |
 | --- | --- |
-| [![连续开合](continuous.gif)](continuous.gif) | [![停留约 1 秒](preview.gif)](preview.gif) |
+| [![Continuous motion](continuous.gif)](continuous.gif) | [![One-second pause](preview.gif)](preview.gif) |
 
 ```text
-请用单个 HTML 文件做 4∶3 循环动画。荧光黄绿底，中央用蓝色粗体写 [hello.]。先用一排重叠的蓝色椭圆遮住标题，前 1 秒依次向右滑开，停留约 1 秒，再用 1 秒滑回。标题全程固定。
+Build a looping 4∶3 animation in a single HTML file.
+Center [hello.] in bold blue type on a lime green background.
+Cover it with a row of overlapping blue ovals.
+Slide the ovals to the right one after another over the first second.
+Hold for about one second, then slide them back over the final second.
+Keep the title still throughout.
 ```
 
-把 [hello.] 换成「然后呢？」。长标题可将停顿改为 1.5 秒，总长改为 3.5 秒。
+Replace [hello.] with “What’s next?” For a longer title, hold for 1.5 seconds and extend the loop to 3.5 seconds.
 
-Awesome Visuals · 根据画面反写 · 代码演示 · Prompt 待试
+Awesome Visuals · Prompt written from the example · Code demo · Prompt untested
 
-## 改法与验收
+## Customize and check
 
-用浏览器打开动画源文件，给地址末尾加上 ?pause=0 可看连续版。两版总长均为 3 秒。比较标题完整露出的时间，停顿版应能从容读完一个短词。
+Open the animation in a browser and add ?pause=0 to the URL for continuous motion. Both versions run for three seconds. Compare how long the full title stays visible. Can you read it comfortably in one pass?
 
-[播放 MP4](hello.mp4) · [动画源文件](animation.html) · [全部场景](../README.md) · [回首页](../../README.md)
+[Play MP4](hello.mp4) · [Animation source](animation.html) · [All examples](../README.md) · [Home](../../README.md)

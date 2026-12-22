@@ -1,61 +1,72 @@
 # Awesome Visuals · Prompts & Claude Skills
 
-**希望 AI 让大家的收藏不再吃灰！**
+**English** · [简体中文](README.zh-CN.md)
 
-如果你和我一样，想把网页和产品做得更好，欢迎来 **Awesome Visuals** 👋
+**Let’s use AI to keep our bookmarks from gathering dust.**
 
-这里也欢迎想做一份漂亮的 PPT、创作一支独树一帜的视频，或是用画面讲好一个故事的你。我做这个仓库，是想让我们下次打开空白画布时，知道怎么把收藏过的灵感用起来。
+If you’re like me and want to build better websites and products, welcome to **Awesome Visuals** 👋
 
-有时候，让我收藏一整条视频的，只有一秒。片头的字一出来，画面忽然停了一拍。我会忍不住倒回去看。要是把这一拍用在产品演示里，能不能让人刚好看清最关键的那一步？
+Maybe you’re designing a beautiful slide deck, making a video with a look all its own, or figuring out how to tell a story with pictures. I started this project for that moment when you’re staring at a blank canvas with a whole folder of ideas you love. How do you actually use one?
 
-**我偏爱动感和复古，也喜欢一切让我眼前一亮的画面。** 一行像要跳出画框的字，旧杂志封面上细细的印刷颗粒，或是两种我从没想过能搭在一起的亮色。
+Sometimes I save an entire video for a single second. The title lands, everything pauses for a beat, and I rewind. Could I borrow that pause for a product demo so people catch the one step that matters?
 
-我把这些细节拆成能直接用的 **Prompt**，尽量让两个版本只差一处，方便你看清效果。挑个场景，复制提示词，把方括号里的内容换成自己的。也可以用 [Claude Skill](skills/visual-breakdown/SKILL.md) 拆解你收藏的图片和视频。
+**I love motion, retro design, and anything that makes me look twice.** Type that seems to leap off the page. The grain on an old magazine cover. Two bright colors I’d never think to put together.
+
+I turn those details into **prompts** you can try. Where possible, I put two versions side by side and change just one thing so you can see what it does. Pick an example, copy the prompt, and swap in your own words where you see brackets. You can also use the [Claude Skill](skills/visual-breakdown/SKILL.md) to break down an image or video you’ve saved.
 
 <a id="cases"></a>
 
-## 你想做什么？
+## What do you want to make?
 
-[文章封面 001](#case-001) · [视频开场 002](#case-002) · [全部案例](gallery/README.md)
+[Article cover 001](#case-001) · [Video intro 002](#case-002) · [All examples](gallery/README.md)
 
 <a id="case-001"></a>
 
-## 001 · 文章封面 · 给亮色插画加一道蓝色硬阴影
+## 001 · Article cover · Lift a flower off the page with a blue shadow
 
-花朵位置不变，蓝色边缘让花瓣从纸面上浮起来。　**SVG · 4∶3**
+The flower stays put. A crisp blue edge makes it look like a paper cutout.　**SVG · 4∶3**
 
-| 无阴影 | 蓝色硬阴影 |
+| No shadow | Hard blue shadow |
 | --- | --- |
-| [![无阴影](gallery/001-bloom/flat.png)](gallery/001-bloom/flat.png) | [![蓝色硬阴影](gallery/001-bloom/cover.png)](gallery/001-bloom/cover.png) |
+| [![No shadow](gallery/001-bloom/flat.png)](gallery/001-bloom/flat.png) | [![Hard blue shadow](gallery/001-bloom/cover.png)](gallery/001-bloom/cover.png) |
 
 ```text
-请生成一张 1200×900 的 SVG 封面。奶油色底，左上放粗黑大标题 [Bloom!]。右下画一朵超出画面的粉色花，花后叠一层向右下错开的蓝色硬阴影。保留左下留白，确保标题完整可读。
+Create a 1200 × 900 SVG cover with a cream background.
+Set [Bloom!] in large, bold black type at the top left.
+Draw a pink flower at the bottom right, cropped by the frame.
+Place a solid blue copy behind it, offset down and to the right, with no blur.
+Keep the bottom left open and the full title legible.
 ```
 
-把 [Bloom!] 换成短标题，如「周末实验」。
+Replace [Bloom!] with a short title like “Weekend Lab.”
 
-Awesome Visuals · 根据画面反写 · 代码演示 · Prompt 待试
+Awesome Visuals · Prompt written from the example · Code demo · Prompt untested
 
-[SVG 源文件](gallery/001-bloom/cover.svg) · [改法与验收](gallery/001-bloom/README.md) · [回目录](#cases)
+[SVG source](gallery/001-bloom/cover.svg) · [Customize and check](gallery/001-bloom/README.md) · [Back to examples](#cases)
 
 <a id="case-002"></a>
 
-## 002 · 视频开场 · 让片头停一秒，再收回标题
+## 002 · Video intro · Give the title a second to land
 
-三秒里留出一秒读标题，适合片头和章节切换。　**HTML 动画 · 3 秒**
+A one-second pause gives viewers time to read a short title in a three-second intro.　**HTML animation · 3 s**
 
-| 连续开合 | 停留约 1 秒 |
+| Continuous motion | One-second pause |
 | --- | --- |
-| [![连续开合](gallery/002-hello/continuous.gif)](gallery/002-hello/continuous.gif) | [![停留约 1 秒](gallery/002-hello/preview.gif)](gallery/002-hello/preview.gif) |
+| [![Continuous motion](gallery/002-hello/continuous.gif)](gallery/002-hello/continuous.gif) | [![One-second pause](gallery/002-hello/preview.gif)](gallery/002-hello/preview.gif) |
 
 ```text
-请用单个 HTML 文件做 4∶3 循环动画。荧光黄绿底，中央用蓝色粗体写 [hello.]。先用一排重叠的蓝色椭圆遮住标题，前 1 秒依次向右滑开，停留约 1 秒，再用 1 秒滑回。标题全程固定。
+Build a looping 4∶3 animation in a single HTML file.
+Center [hello.] in bold blue type on a lime green background.
+Cover it with a row of overlapping blue ovals.
+Slide the ovals to the right one after another over the first second.
+Hold for about one second, then slide them back over the final second.
+Keep the title still throughout.
 ```
 
-把 [hello.] 换成「然后呢？」。长标题可将停顿改为 1.5 秒，总长改为 3.5 秒。
+Replace [hello.] with “What’s next?” For a longer title, hold for 1.5 seconds and extend the loop to 3.5 seconds.
 
-Awesome Visuals · 根据画面反写 · 代码演示 · Prompt 待试
+Awesome Visuals · Prompt written from the example · Code demo · Prompt untested
 
-[播放 MP4](gallery/002-hello/hello.mp4) · [动画源文件](gallery/002-hello/animation.html) · [改法与验收](gallery/002-hello/README.md) · [回目录](#cases)
+[Play MP4](gallery/002-hello/hello.mp4) · [Animation source](gallery/002-hello/animation.html) · [Customize and check](gallery/002-hello/README.md) · [Back to examples](#cases)
 
-下载仓库后，用浏览器打开 [index.html](index.html) 即可筛选场景和复制 Prompt。
+Download the repository and open [index.html](index.html) in a browser to filter examples and copy prompts.
