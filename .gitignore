@@ -1,0 +1,5 @@
+/inbox/
+/.local/
+.DS_Store
+.env
+.env.*

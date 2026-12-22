@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Awesome Visuals · Prompts &amp; Claude Skills</title>
+<style>
+*{box-sizing:border-box}body{background:#faf9f6;color:#1b1923;margin:0;font:16px/1.6 "Helvetica Neue",Arial,"PingFang SC",sans-serif}
+main{width:min(1040px,92%);margin:auto;padding:44px 0}header{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;border-bottom:2px solid;padding-bottom:16px}
+h1,h2,p{margin:0}h1{font-size:clamp(34px,5vw,62px);font-weight:800;line-height:1;letter-spacing:-.065em}
+h1 i{color:#fa4586;font-style:normal}header span,.meta{font:600 12px/1.6 monospace;letter-spacing:.06em}
+article{display:grid;grid-template-columns:49% 1fr;gap:4%;align-items:center;border-bottom:1px solid #d0cfc9;padding:32px 0}
+img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;border-radius:6px}
+h2{font-size:clamp(22px,2.5vw,29px);letter-spacing:-.03em;margin-top:8px}p{color:#5d5a60}
+.prompt{font-size:16px;line-height:1.75;margin:17px 0 20px;user-select:all}
+footer,.meta{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.meta b{background:#ffd1df;padding:2px 10px;border-radius:22px}article:nth-of-type(even) b{background:#d6fc51}
+button{font-family:inherit;font-size:15px;font-weight:600;color:white;background:#222bca;border:none;padding:11px 21px;border-radius:5px;cursor:pointer}
+button:hover{background:#171b81}a{color:#292550;text-underline-offset:4px;font-size:14px}
+aside{color:#615d68;font-size:14px;padding:22px 0}
+@media(max-width:730px){main{padding:24px 0;width:90%}article{display:flex;flex-direction:column;gap:20px;align-items:stretch;padding:24px 0}footer{gap:10px}header span{font-size:11px}}
+
+nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.intro{margin:19px 0 0;max-width:48em;font-size:16px}
+.intro summary{font-weight:600;color:#292550}
+.intro p{line-height:1.8;margin-top:10px}
+.intro strong{color:#1b1923}
+nav button{padding:7px 17px;background:none;color:#272637;border:1px solid #ceccd1;border-radius:22px;font-size:14px}
+nav button:hover,nav [aria-pressed=true]{background:#22212a;color:white;border-color:#22212a}
+nav a{margin-left:auto;align-self:center}article[hidden]{display:none}
+.pair{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+figure{margin:0}figcaption{text-align:center;font-size:13px;margin-top:7px;font-weight:600}
+small{font-size:12px;display:block;margin-top:13px;color:#67646a}small a{font-size:inherit}
+.meta{gap:9px}footer{gap:14px}
+details{margin-top:10px;font-size:14px;color:#504d58}summary{cursor:pointer}
+article{scroll-margin-top:12px}.prompt{font-size:15px;margin:12px 0 15px}
+@media(min-width:1000px){.pair{gap:13px}}
+@media(max-width:500px){nav{gap:6px}nav button{padding:5px 10px}nav a{font-size:13px}}
+</style>
+<main>
+<header><h1>Awesome Visuals<i>.</i></h1><span>PROMPTS &amp; CLAUDE SKILLS</span></header>
+<details class="intro"><summary>为什么做 Awesome Visuals？</summary>__INTRO__</details>
+<nav aria-label="按用途筛选">__FILTERS__<a href="skills/visual-breakdown/SKILL.md">视觉拆解 Skill ↗</a></nav>
+__CASES__
+<aside>选一个场景，复制 Prompt，换掉方括号里的内容。点图可看大图。</aside>
+</main>
+<script>
+const filters=document.querySelectorAll('nav button');
+filters.forEach(btn=>btn.onclick=()=>{
+ filters.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+ document.querySelectorAll('article').forEach(a=>a.hidden=!!btn.dataset.scene && a.dataset.scene!==btn.dataset.scene);
+});
+document.querySelectorAll('article button').forEach(btn=>btn.onclick=async()=>{
+ const el=btn.closest('section').querySelector('.prompt');
+ try{await navigator.clipboard.writeText(el.textContent);btn.textContent='已复制 ✓'}
+ catch{const sel=getSelection();sel.selectAllChildren(el);btn.textContent='已选中，请手动复制'}
+ setTimeout(()=>btn.textContent='复制 Prompt',2200)
+})
+</script></html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Awesome Visuals · Prompts &amp; Claude Skills</title>
+<style>
+*{box-sizing:border-box}body{background:#faf9f6;color:#1b1923;margin:0;font:16px/1.6 "Helvetica Neue",Arial,"PingFang SC",sans-serif}
+main{width:min(1040px,92%);margin:auto;padding:44px 0}header{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;border-bottom:2px solid;padding-bottom:16px}
+h1,h2,p{margin:0}h1{font-size:clamp(34px,5vw,62px);font-weight:800;line-height:1;letter-spacing:-.065em}
+h1 i{color:#fa4586;font-style:normal}header span,.meta{font:600 12px/1.6 monospace;letter-spacing:.06em}
+article{display:grid;grid-template-columns:49% 1fr;gap:4%;align-items:center;border-bottom:1px solid #d0cfc9;padding:32px 0}
+img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;border-radius:6px}
+h2{font-size:clamp(22px,2.5vw,29px);letter-spacing:-.03em;margin-top:8px}p{color:#5d5a60}
+.prompt{font-size:16px;line-height:1.75;margin:17px 0 20px;user-select:all}
+footer,.meta{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.meta b{background:#ffd1df;padding:2px 10px;border-radius:22px}article:nth-of-type(even) b{background:#d6fc51}
+button{font-family:inherit;font-size:15px;font-weight:600;color:white;background:#222bca;border:none;padding:11px 21px;border-radius:5px;cursor:pointer}
+button:hover{background:#171b81}a{color:#292550;text-underline-offset:4px;font-size:14px}
+aside{color:#615d68;font-size:14px;padding:22px 0}
+@media(max-width:730px){main{padding:24px 0;width:90%}article{display:flex;flex-direction:column;gap:20px;align-items:stretch;padding:24px 0}footer{gap:10px}header span{font-size:11px}}
+
+nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.intro{margin:19px 0 0;max-width:48em;font-size:16px}
+.intro summary{font-weight:600;color:#292550}
+.intro p{line-height:1.8;margin-top:10px}
+.intro strong{color:#1b1923}
+nav button{padding:7px 17px;background:none;color:#272637;border:1px solid #ceccd1;border-radius:22px;font-size:14px}
+nav button:hover,nav [aria-pressed=true]{background:#22212a;color:white;border-color:#22212a}
+nav a{margin-left:auto;align-self:center}article[hidden]{display:none}
+.pair{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+figure{margin:0}figcaption{text-align:center;font-size:13px;margin-top:7px;font-weight:600}
+small{font-size:12px;display:block;margin-top:13px;color:#67646a}small a{font-size:inherit}
+.meta{gap:9px}footer{gap:14px}
+details{margin-top:10px;font-size:14px;color:#504d58}summary{cursor:pointer}
+article{scroll-margin-top:12px}.prompt{font-size:15px;margin:12px 0 15px}
+@media(min-width:1000px){.pair{gap:13px}}
+@media(max-width:500px){nav{gap:6px}nav button{padding:5px 10px}nav a{font-size:13px}}
+</style>
+<main>
+<header><h1>Awesome Visuals<i>.</i></h1><span>PROMPTS &amp; CLAUDE SKILLS</span></header>
+<details class="intro"><summary>为什么做 Awesome Visuals？</summary><p><strong>希望 AI 让大家的收藏不再吃灰！</strong></p>
+<p>如果你和我一样，想把网页和产品做得更好，欢迎来 <strong>Awesome Visuals</strong> 👋</p>
+<p>这里也欢迎想做一份漂亮的 PPT、创作一支独树一帜的视频，或是用画面讲好一个故事的你。我做这个仓库，是想让我们下次打开空白画布时，知道怎么把收藏过的灵感用起来。</p>
+<p>有时候，让我收藏一整条视频的，只有一秒。片头的字一出来，画面忽然停了一拍。我会忍不住倒回去看。要是把这一拍用在产品演示里，能不能让人刚好看清最关键的那一步？</p>
+<p><strong>我偏爱动感和复古，也喜欢一切让我眼前一亮的画面。</strong> 一行像要跳出画框的字，旧杂志封面上细细的印刷颗粒，或是两种我从没想过能搭在一起的亮色。</p>
+<p>我把这些细节拆成能直接用的 <strong>Prompt</strong>，尽量让两个版本只差一处，方便你看清效果。挑个场景，复制提示词，把方括号里的内容换成自己的。也可以用 <a href="skills/visual-breakdown/SKILL.md">Claude Skill</a> 拆解你收藏的图片和视频。</p></details>
+<nav aria-label="按用途筛选"><button type="button" data-scene="" aria-pressed="true">全部</button><button type="button" data-scene="文章封面" aria-pressed="false">文章封面</button><button type="button" data-scene="视频开场" aria-pressed="false">视频开场</button><a href="skills/visual-breakdown/SKILL.md">视觉拆解 Skill ↗</a></nav>
+<article id="case-001" data-scene="文章封面">
+<div class="pair"><figure><a href="gallery/001-bloom/flat.png"><img src="gallery/001-bloom/flat.png" alt="无阴影"></a><figcaption>无阴影</figcaption></figure><figure><a href="gallery/001-bloom/cover.png"><img src="gallery/001-bloom/cover.png" alt="蓝色硬阴影"></a><figcaption>蓝色硬阴影</figcaption></figure></div>
+<section><div class="meta"><b>001</b>文章封面　SVG · 4∶3</div>
+<h2>给亮色插画加一道蓝色硬阴影</h2><p>花朵位置不变，蓝色边缘让花瓣从纸面上浮起来。</p>
+<div class="prompt" style="white-space:pre-wrap">请生成一张 1200×900 的 SVG 封面。奶油色底，左上放粗黑大标题 [Bloom!]。右下画一朵超出画面的粉色花，花后叠一层向右下错开的蓝色硬阴影。保留左下留白，确保标题完整可读。</div>
+<footer><button type="button" aria-live="polite">复制 Prompt</button><span><a href="gallery/001-bloom/cover.svg">SVG 源文件</a></span></footer>
+<details><summary>怎么改成自己的内容？</summary>把 [Bloom!] 换成短标题，如「周末实验」。<br>在 SVG 里隐藏蓝色花朵副本即可得到左图。对照手机缩略图，标题应完整可读，花瓣下缘有清晰的蓝色轮廓。</details>
+<small>Awesome Visuals · 根据画面反写 · 代码演示 · Prompt 待试</small></section></article>
+<article id="case-002" data-scene="视频开场">
+<div class="pair"><figure><a href="gallery/002-hello/continuous.gif"><img src="gallery/002-hello/continuous.gif" alt="连续开合"></a><figcaption>连续开合</figcaption></figure><figure><a href="gallery/002-hello/preview.gif"><img src="gallery/002-hello/preview.gif" alt="停留约 1 秒"></a><figcaption>停留约 1 秒</figcaption></figure></div>
+<section><div class="meta"><b>002</b>视频开场　HTML 动画 · 3 秒</div>
+<h2>让片头停一秒，再收回标题</h2><p>三秒里留出一秒读标题，适合片头和章节切换。</p>
+<div class="prompt" style="white-space:pre-wrap">请用单个 HTML 文件做 4∶3 循环动画。荧光黄绿底，中央用蓝色粗体写 [hello.]。先用一排重叠的蓝色椭圆遮住标题，前 1 秒依次向右滑开，停留约 1 秒，再用 1 秒滑回。标题全程固定。</div>
+<footer><button type="button" aria-live="polite">复制 Prompt</button><span><a href="gallery/002-hello/hello.mp4">播放 MP4</a> · <a href="gallery/002-hello/animation.html">动画源文件</a></span></footer>
+<details><summary>怎么改成自己的内容？</summary>把 [hello.] 换成「然后呢？」。长标题可将停顿改为 1.5 秒，总长改为 3.5 秒。<br>用浏览器打开动画源文件，给地址末尾加上 ?pause=0 可看连续版。两版总长均为 3 秒。比较标题完整露出的时间，停顿版应能从容读完一个短词。</details>
+<small>Awesome Visuals · 根据画面反写 · 代码演示 · Prompt 待试</small></section></article>
+<aside>选一个场景，复制 Prompt，换掉方括号里的内容。点图可看大图。</aside>
+</main>
+<script>
+const filters=document.querySelectorAll('nav button');
+filters.forEach(btn=>btn.onclick=()=>{
+ filters.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+ document.querySelectorAll('article').forEach(a=>a.hidden=!!btn.dataset.scene && a.dataset.scene!==btn.dataset.scene);
+});
+document.querySelectorAll('article button').forEach(btn=>btn.onclick=async()=>{
+ const el=btn.closest('section').querySelector('.prompt');
+ try{await navigator.clipboard.writeText(el.textContent);btn.textContent='已复制 ✓'}
+ catch{const sel=getSelection();sel.selectAllChildren(el);btn.textContent='已选中，请手动复制'}
+ setTimeout(()=>btn.textContent='复制 Prompt',2200)
+})
+</script></html>

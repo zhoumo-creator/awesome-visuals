@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="BLOOM, oversized hot pink flower with a blue shadow on cream paper">
+<defs>
+ <ellipse id="petal" cx="0" cy="-245" rx="118" ry="219"/>
+ <g id="flower">
+ <use href="#petal" transform="rotate(0)"/>
+ <use href="#petal" transform="rotate(36)"/>
+ <use href="#petal" transform="rotate(72)"/>
+ <use href="#petal" transform="rotate(108)"/>
+ <use href="#petal" transform="rotate(144)"/>
+ <use href="#petal" transform="rotate(180)"/>
+ <use href="#petal" transform="rotate(216)"/>
+ <use href="#petal" transform="rotate(252)"/>
+ <use href="#petal" transform="rotate(288)"/>
+ <use href="#petal" transform="rotate(324)"/>
+ </g>
+</defs>
+<rect width="1200" height="900" fill="#fff3dc"/>
+<g transform="translate(940 682) rotate(14)">
+ <use href="#flower" x="28" y="38" fill="#2631cc"/>
+ <use href="#flower" fill="#ff558e"/>
+ <circle r="138" fill="#ffce14"/>
+ <circle r="59" fill="#1d1831"/>
+</g>
+<g font-family="Helvetica Neue,Arial,sans-serif" fill="#1d1831">
+ <g font-size="26" font-weight="bold" letter-spacing="2">
+ <text x="53" y="66">FIELD NOTES</text><text x="1146" y="66" text-anchor="end">STILL / 01</text>
+ </g>
+ <path d="M55 94H1145" stroke="#1d1831" stroke-width="3"/>
+ <text x="34" y="303" font-size="251" font-weight="bold" letter-spacing="-16" textLength="860" lengthAdjust="spacingAndGlyphs">Bloom!</text>
+ <text x="60" y="374" font-size="34" font-weight="500">A shadow in blue.</text>
+ <g transform="translate(60 760)">
+ <circle cx="37" cy="37" r="37" fill="#ff558e"/><circle cx="119" cy="37" r="37" fill="#2631cc"/>
+ <path d="M205 37H330m-32 -32 32 32-32 32" fill="none" stroke="#1d1831" stroke-width="7"/>
+ </g>
+</g>
+</svg>

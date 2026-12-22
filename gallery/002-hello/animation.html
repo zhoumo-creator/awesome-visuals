@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>hello. — a three-second title study</title>
+<style>body{margin:0;background:#181822;display:grid;min-height:100vh;place-items:center}svg{width:min(100vw,133.33vh);height:auto;display:block}</style>
+<svg viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A stack of blue ovals slides away to reveal hello.">
+<rect width="1200" height="900" fill="#d6fc51"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" fill="#222bca">
+<text font-size="332" font-weight="bold" letter-spacing="-21" x="585" y="565" text-anchor="middle">hello.</text>
+<g id="curtain"></g>
+<rect width="1200" height="100" fill="#d6fc51"/><rect y="800" width="1200" height="100" fill="#d6fc51"/>
+<g font-size="26" font-weight="bold" letter-spacing="2">
+ <text x="53" y="66">FIELD NOTES</text><text x="1146" y="66" text-anchor="end">MOTION / 02</text>
+ <text x="55" y="863">A LITTLE PAUSE</text><text x="1146" y="863" text-anchor="end">03 SEC</text>
+</g>
+<path d="M55 94H1145 M55 805H1145" stroke="#222bca" stroke-width="3"/>
+</g>
+</svg>
+<script>
+const curtain=document.getElementById('curtain');
+const ovals=Array.from({length:11},(_,i)=>{
+ const oval=document.createElementNS('http://www.w3.org/2000/svg','ellipse');
+ for (let [k,v] of Object.entries({rx:245,ry:331,cy:450,fill:'#222bca',stroke:'#d6fc51','stroke-width':5})) oval.setAttribute(k,v);
+ curtain.append(oval);
+ return oval;
+});
+const ease=x=>.5-.5*Math.cos(Math.PI*Math.min(1,Math.max(0,x)));
+const pause = new URLSearchParams(location.search).get('pause') !== '0';
+function frame(t){
+ if(!pause) t = t<1.5 ? t*1.07/1.5 : 1.92+(t-1.5)*1.08/1.5;
+ ovals.forEach((o,i)=>{
+ const lag=(10-i)*.035;
+ const amount=ease((t-lag)/.72)-ease((t-1.92-lag)/.72);
+ o.setAttribute('cx',i*120+1490*amount);
+ });
+}
+if(!pause)document.querySelector('text[x="55"]').textContent='NO PAUSE';
+const still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function animate(ms){frame(ms/1000%3);requestAnimationFrame(animate)}
+if(still)frame(1.5);else requestAnimationFrame(animate);
+</script></html>
