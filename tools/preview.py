@@ -86,8 +86,12 @@ def md_case(directory, number, c, lang, full=False):
     links = [f"[{key}]({base}{val})" for key,val in c.get("links",{}).items()]
     if not full:
         links += [f"[{guide}]({base}{readme})", "[Back to examples](#cases)" if en else "[回目录](#cases)"]
+    prompt = "```text\n" + c["prompt"] + "\n```"
+    if not full and len(c["prompt"]) > 350:
+        summary = "Show full prompt" if en else "展开完整 Prompt"
+        prompt = f"<details>\n<summary>{summary}</summary>\n\n{prompt}\n\n</details>"
     blocks = [title, f"{c['effect']}　**{c['format']}**", visual,
-              "```text\n" + c["prompt"] + "\n```", c["replace"],
+              prompt, c["replace"],
               f"{author} · {c['origin']} · {c['status']}"]
     if full:
         blocks.insert(1, switch(lang))
@@ -118,6 +122,9 @@ def html_case(directory, number, c, lang):
 
 
 def build():
+    for folder in gallery.iterdir():
+        if folder.is_dir() and re.match(r"^\d{3,}-", folder.name) and not (folder/"case.json").is_file():
+            raise ValueError(f"{folder.name} 缺少 case.json，只有收藏卡无法生成首页")
     for path in sorted(gallery.glob("*/case.json")):
         if path.is_symlink() or path.parent.is_symlink():
             raise ValueError(f"请使用仓库中的实际文件 {path}")
@@ -149,8 +156,8 @@ def build_language(lang, cases):
         "FILTER": "Filter by use case" if en else "按用途筛选",
         "SKILL": "Visual breakdown skill" if en else "视觉拆解 Skill",
         "SKILL_FILE": skill_name,
-        "TIP": ("Choose an example, copy the prompt, and replace the text in brackets. Click an image to enlarge it."
-                if en else "选一个场景，复制 Prompt，换掉方括号里的内容。点图可看大图。"),
+        "TIP": ("Click an image to enlarge it. Open “How to adapt it” to see what you can change."
+                if en else "点图可看大图。展开「怎么改成自己的内容？」查看可替换的细节。"),
         "COPIED": "Copied ✓" if en else "已复制 ✓",
         "SELECTED": "Selected · Copy manually" if en else "已选中，请手动复制",
     }

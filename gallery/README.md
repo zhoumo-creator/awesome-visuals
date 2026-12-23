@@ -11,3 +11,11 @@
 ## Video intro
 
 - [002 · Give the title a second to land](002-hello/README.md)　HTML animation · 3 s · Code demo · Prompt untested
+
+## Product demo
+
+- [003 · Tuck the Aura Ring behind the title](003-aura-ring/README.md)　Opening frame · 16∶9 · OpenAI ImageGen preview · English prompt
+
+## Retro poster
+
+- [004 · Run a fold through a newsprint headline](004-newsprint/README.md)　Poster · 3∶4 · OpenAI ImageGen preview · English prompt

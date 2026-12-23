@@ -1,0 +1,30 @@
+{
+  "preview": "preview.jpg",
+  "author": "@alexandr_wang",
+  "source": "https://x.com/alexandr_wang/status/1881679669176746039",
+  "featured": true,
+  "en": {
+    "scene": "Retro poster",
+    "title": "Run a fold through a newsprint headline",
+    "effect": "A crease bends the word “long.” Rough paper edges and uneven ink make a digital poster feel like a full-page newspaper ad.",
+    "format": "Poster · 3∶4",
+    "label": "A white four-line headline on folded charcoal newsprint on a wooden table",
+    "prompt": "A realistic overhead photograph, portrait 3:4, of a full-page newspaper advertisement spread open on a warm light-brown wooden table with visible wood grain. The newspaper page fills most of the frame, seen from directly above, with slightly uneven, torn white paper edges at the top and bottom and narrow white margins on the left and right.\nThe advertisement itself is a solid dark charcoal-gray full-page panel with visible newsprint grain, mottled ink texture, faint scratches and slightly uneven tone. A horizontal fold crease runs across the middle of the page, casting a soft shadow line, and the letters that cross the crease are slightly bent by the fold.\nTypography, all in white:\n- Near the top, a small centered line of uppercase, widely letter-spaced sans-serif: \"WEEKEND NOTES,\"\n- In the center, a very large light-weight geometric sans-serif headline, stacked and left-aligned on four lines: \"Design\" / \"for the\" / \"long\" / \"run.\" The fold crease crosses the lower part of the headline.\n- Below the headline, a white handwritten signature scribble, and under it two small lines of white uppercase sans-serif: \"STUDIO NOTES\" / \"CREATIVE DIRECTION\".\n- At the bottom left of the gray panel, a small lowercase sans-serif wordmark \"paper\"; at the bottom right, a small white QR code.\nSoft natural daylight, neutral color, documentary photo feel. No other text, no political slogans, no people.",
+    "replace": "Write the headline one line at a time, e.g. “Take” / “the” / “scenic” / “route.” Place the crease across line three. Replace the signature and use your own tested QR code.",
+    "origin": "Prompt reconstructed from the photo with new copy",
+    "status": "OpenAI ImageGen preview · English prompt",
+    "notes": "Look for a single horizontal crease and check that the thinnest letters stay legible. In this preview the fold bends “long” without breaking the word. The QR pattern is decorative.\n\nThe original Grok Bot test used the English prompt once without a reference image (864 × 1152). The headline was spelled correctly, but extra vertical folds appeared. The type was rounder, the signature was a scribble, and the masthead and stacked pages were missing. For a fuller newspaper look, explicitly request layered edges on the left."
+  },
+  "zh-CN": {
+    "scene": "复古海报",
+    "title": "让一道报纸折痕穿过大标题",
+    "effect": "折痕把「long」轻轻折弯。再加上毛纸边和深浅不一的油墨，海报就像从报纸上撕下来的整版广告。",
+    "format": "海报 · 3∶4",
+    "label": "木桌上摊开一张深灰色报纸，横折痕穿过四行白色大标题",
+    "prompt": "拍一张写实的竖版 3:4 俯拍照片。一张整版报纸广告摊开在暖浅棕色木桌上，木纹清晰。从正上方拍摄，报纸占据画面大部分，上下白色纸边略有撕裂、参差不齐，左右留窄白边。\n整版广告铺满深炭灰色，能看见新闻纸颗粒、斑驳油墨、细小划痕和轻微的色调不均。页面中央有一道横向折痕，投下柔和的阴影线，穿过折痕的字母也随纸面轻微弯折。\n所有文字都用白色。\n- 靠近顶部居中排一行小号大写无衬线字「WEEKEND NOTES,」，拉宽字距。\n- 中央用极大的细体几何无衬线字，左对齐分四行排「Design」／「for the」／「long」／「run.」。让折痕穿过标题下半部。\n- 标题下方放白色手写签名，再往下用小号大写无衬线字排两行「STUDIO NOTES」／「CREATIVE DIRECTION」。\n- 灰色版面左下角放小写无衬线字标「paper」，右下角放一个白色小二维码。\n柔和的自然日光，中性色调，纪实摄影质感。不要其他文字、政治口号或人物。",
+    "replace": "把标题按行写成「Take」／「the」／「scenic」／「route.」，让折痕穿过第三行。替换署名，发布前换上自己测过的二维码。",
+    "origin": "根据照片反写，另拟文案",
+    "status": "OpenAI ImageGen 英文版预览 · 中文译文待试",
+    "notes": "检查画面是否只有一道横折痕，最细的笔画是否仍然清楚。预览里「long」随折痕弯曲，整词依然可读。右下角的二维码仅作装饰。\n\n据 Grok Bot 实测记录，英文 Prompt 无参考图生成一次（864 × 1152）。标题拼写正确，但多出竖折痕，字形偏圆，签名潦草，也少了原图的报头和叠页边。想让它更像一整份报纸，可以明确要求左边露出几层错开的纸页。"
+  }
+}

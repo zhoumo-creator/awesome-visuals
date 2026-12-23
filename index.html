@@ -34,7 +34,8 @@ figure{margin:0}figcaption{text-align:center;font-size:13px;margin-top:7px;font-
 small{font-size:12px;display:block;margin-top:13px;color:#67646a}small a{font-size:inherit}
 .meta{gap:9px}footer{gap:14px}
 details{margin-top:10px;font-size:14px;color:#504d58}summary{cursor:pointer}
-article{scroll-margin-top:12px}.prompt{font-size:15px;margin:12px 0 15px}
+article{scroll-margin-top:12px}.prompt{font-size:15px;margin:12px 0 15px;max-height:14em;overflow:auto;overflow-wrap:anywhere}
+.single img{aspect-ratio:auto;max-height:560px}
 @media(min-width:1000px){.pair{gap:13px}}
 @media(max-width:500px){nav{gap:6px}nav button{padding:5px 10px}nav a{font-size:13px}}
 </style>
@@ -47,7 +48,7 @@ article{scroll-margin-top:12px}.prompt{font-size:15px;margin:12px 0 15px}
 <p>Sometimes I save an entire video for a single second. The title lands, everything pauses for a beat, and I rewind. Could I borrow that pause for a product demo so people catch the one step that matters?</p>
 <p><strong>I love motion, retro design, and anything that makes me look twice.</strong> Type that seems to leap off the page. The grain on an old magazine cover. Two bright colors I’d never think to put together.</p>
 <p>I turn those details into <strong>prompts</strong> you can try. Where possible, I put two versions side by side and change just one thing so you can see what it does. Pick an example, copy the prompt, and swap in your own words where you see brackets. You can also use the <a href="skills/visual-breakdown/SKILL.md">Claude Skill</a> to break down an image or video you’ve saved.</p></details></div>
-<nav aria-label="Filter by use case"><button type="button" data-scene="" aria-pressed="true">All</button><button type="button" data-scene="Article cover" aria-pressed="false">Article cover</button><button type="button" data-scene="Video intro" aria-pressed="false">Video intro</button><a href="skills/visual-breakdown/SKILL.md">Visual breakdown skill ↗</a></nav>
+<nav aria-label="Filter by use case"><button type="button" data-scene="" aria-pressed="true">All</button><button type="button" data-scene="Article cover" aria-pressed="false">Article cover</button><button type="button" data-scene="Video intro" aria-pressed="false">Video intro</button><button type="button" data-scene="Product demo" aria-pressed="false">Product demo</button><button type="button" data-scene="Retro poster" aria-pressed="false">Retro poster</button><a href="skills/visual-breakdown/SKILL.md">Visual breakdown skill ↗</a></nav>
 <article id="case-001" data-scene="Article cover">
 <div class="pair"><figure><a href="gallery/001-bloom/flat.png"><img src="gallery/001-bloom/flat.png" alt="No shadow"></a><figcaption>No shadow</figcaption></figure><figure><a href="gallery/001-bloom/cover.png"><img src="gallery/001-bloom/cover.png" alt="Hard blue shadow"></a><figcaption>Hard blue shadow</figcaption></figure></div>
 <section><div class="meta"><b>001</b>Article cover　SVG · 4∶3</div>
@@ -73,7 +74,40 @@ Keep the title still throughout.</div>
 <footer><button type="button" aria-live="polite">Copy prompt</button><span><a href="gallery/002-hello/hello.mp4">Play MP4</a> · <a href="gallery/002-hello/animation.html">Animation source</a></span></footer>
 <details><summary>How to adapt it</summary>Replace [hello.] with “What’s next?” For a longer title, hold for 1.5 seconds and extend the loop to 3.5 seconds.<br>Open the animation in a browser and add ?pause=0 to the URL for continuous motion. Both versions run for three seconds. Compare how long the full title stays visible. Can you read it comfortably in one pass?</details>
 <small>Awesome Visuals · Prompt written from the example · Code demo · Prompt untested</small></section></article>
-<aside>Choose an example, copy the prompt, and replace the text in brackets. Click an image to enlarge it.</aside>
+<article id="case-003" data-scene="Product demo">
+<div class="single"><figure><a href="gallery/003-aura-ring/preview.jpg"><img src="gallery/003-aura-ring/preview.jpg" alt="A brushed titanium ring overlaps the serif title on warm paper"></a><figcaption>A brushed titanium ring overlaps the serif title on warm paper</figcaption></figure></div>
+<section><div class="meta"><b>003</b>Product demo　Opening frame · 16∶9</div>
+<h2>Tuck the Aura Ring behind the title</h2><p>The rim meets the italic R. That small overlap gives a still opening frame depth before anything moves.</p>
+<div class="prompt" style="white-space:pre-wrap">A restrained hardware product poster, landscape 16:9, like the opening frame of a product film.
+Background: warm off-white paper (#F4F2EC) with a very fine, subtle paper-fiber texture, evenly lit, no vignette, lots of empty space.
+Title: large high-contrast serif type centered in the upper third, reading &quot;Aura Ring&quot; in near-black. &quot;Aura&quot; in roman serif, &quot;Ring&quot; in italic serif, with a period after &quot;Aura&quot;. The letterforms are elegant and editorial, similar to a modern Didone/transitional serif.
+Subject: a single 3D-rendered titanium smart ring, centered, tilted about 35 degrees and seen from slightly above, so the oval opening faces the upper left. The outer band is brushed satin titanium, silver-gray with soft gradient reflections; the inner band is dark graphite with faint reflections. A thin vertical seam line runs across the outer band on the right side. The top edge of the ring slightly overlaps and passes behind the lower part of the title letters.
+Lighting: soft, diffused studio light from the upper left, gentle soft shadow cast to the lower right of the ring on the paper.
+Bottom center: two small lines of light gray sans-serif text: &quot;A CONCEPT BY HEYPCB&quot; in tiny uppercase, and below it &quot;A flex circuit wrapped in titanium.&quot;
+No navigation bar, no logos, no other objects. Clean, minimal, premium.</div>
+<footer><button type="button" aria-live="polite">Copy prompt</button><span></span></footer>
+<details><summary>How to adapt it</summary>Try a watch titled “Orbit. Watch” with Watch in italics. Replace both credit lines and keep the rim just behind the letters.<br>Check the title at phone size. In this preview the rim meets the R but partially covers the period. Leave a little more room around the punctuation if it matters to the name.
+
+The original Grok Bot test used the English prompt once without a reference image (1280 × 720). The paper and brushed metal came through, but the ring sat below the title and faced the viewer more directly. An extra comma appeared after HEYPCB.</details>
+<small><a href="https://x.com/justinplaygame/status/2134761467333484557">@justinplaygame</a> · Prompt reconstructed from the opening frame · OpenAI ImageGen preview · English prompt</small></section></article>
+<article id="case-004" data-scene="Retro poster">
+<div class="single"><figure><a href="gallery/004-newsprint/preview.jpg"><img src="gallery/004-newsprint/preview.jpg" alt="A white four-line headline on folded charcoal newsprint on a wooden table"></a><figcaption>A white four-line headline on folded charcoal newsprint on a wooden table</figcaption></figure></div>
+<section><div class="meta"><b>004</b>Retro poster　Poster · 3∶4</div>
+<h2>Run a fold through a newsprint headline</h2><p>A crease bends the word “long.” Rough paper edges and uneven ink make a digital poster feel like a full-page newspaper ad.</p>
+<div class="prompt" style="white-space:pre-wrap">A realistic overhead photograph, portrait 3:4, of a full-page newspaper advertisement spread open on a warm light-brown wooden table with visible wood grain. The newspaper page fills most of the frame, seen from directly above, with slightly uneven, torn white paper edges at the top and bottom and narrow white margins on the left and right.
+The advertisement itself is a solid dark charcoal-gray full-page panel with visible newsprint grain, mottled ink texture, faint scratches and slightly uneven tone. A horizontal fold crease runs across the middle of the page, casting a soft shadow line, and the letters that cross the crease are slightly bent by the fold.
+Typography, all in white:
+- Near the top, a small centered line of uppercase, widely letter-spaced sans-serif: &quot;WEEKEND NOTES,&quot;
+- In the center, a very large light-weight geometric sans-serif headline, stacked and left-aligned on four lines: &quot;Design&quot; / &quot;for the&quot; / &quot;long&quot; / &quot;run.&quot; The fold crease crosses the lower part of the headline.
+- Below the headline, a white handwritten signature scribble, and under it two small lines of white uppercase sans-serif: &quot;STUDIO NOTES&quot; / &quot;CREATIVE DIRECTION&quot;.
+- At the bottom left of the gray panel, a small lowercase sans-serif wordmark &quot;paper&quot;; at the bottom right, a small white QR code.
+Soft natural daylight, neutral color, documentary photo feel. No other text, no political slogans, no people.</div>
+<footer><button type="button" aria-live="polite">Copy prompt</button><span></span></footer>
+<details><summary>How to adapt it</summary>Write the headline one line at a time, e.g. “Take” / “the” / “scenic” / “route.” Place the crease across line three. Replace the signature and use your own tested QR code.<br>Look for a single horizontal crease and check that the thinnest letters stay legible. In this preview the fold bends “long” without breaking the word. The QR pattern is decorative.
+
+The original Grok Bot test used the English prompt once without a reference image (864 × 1152). The headline was spelled correctly, but extra vertical folds appeared. The type was rounder, the signature was a scribble, and the masthead and stacked pages were missing. For a fuller newspaper look, explicitly request layered edges on the left.</details>
+<small><a href="https://x.com/alexandr_wang/status/1881679669176746039">@alexandr_wang</a> · Prompt reconstructed from the photo with new copy · OpenAI ImageGen preview · English prompt</small></section></article>
+<aside>Click an image to enlarge it. Open “How to adapt it” to see what you can change.</aside>
 </main>
 <script>
 const filters=document.querySelectorAll('nav button');

@@ -18,7 +18,7 @@
 
 ## 你想做什么？
 
-[文章封面 001](#case-001) · [视频开场 002](#case-002) · [全部案例](gallery/README.zh-CN.md)
+[文章封面 001](#case-001) · [视频开场 002](#case-002) · [产品演示 003](#case-003) · [复古海报 004](#case-004) · [全部案例](gallery/README.zh-CN.md)
 
 <a id="case-001"></a>
 
@@ -59,5 +59,64 @@ Awesome Visuals · 根据画面反写 · 代码演示 · Prompt 待试
 Awesome Visuals · 根据画面反写 · 代码演示 · Prompt 待试
 
 [播放 MP4](gallery/002-hello/hello.mp4) · [动画源文件](gallery/002-hello/animation.html) · [改法与验收](gallery/002-hello/README.zh-CN.md) · [回目录](#cases)
+
+<a id="case-003"></a>
+
+## 003 · 产品演示 · 让 Aura Ring 从标题后面探出来
+
+戒指上沿与斜体 R 交叠。产品还没动，开场画面就有了前后层次。　**开场静帧 · 16∶9**
+
+![米白纸面上，钛金属戒指与衬线标题相叠](gallery/003-aura-ring/preview.jpg)
+
+<details>
+<summary>展开完整 Prompt</summary>
+
+```text
+制作一张克制的硬件产品海报，横版 16:9，像产品短片的第一帧。
+背景用暖米白色纸张（#F4F2EC），带极细的纸纤维纹理。光线均匀，无暗角，大量留白。
+在画面上方三分之一处居中排近黑色大标题「Aura. Ring」。用笔画粗细对比强烈的衬线字，接近现代迪多体或过渡型衬线体。「Aura」用正体，后加句点，「Ring」用斜体。
+中央只放一只 3D 渲染的钛金属智能戒指，倾斜约 35 度，略微俯视，椭圆开口朝左上方。外圈为银灰色缎面拉丝钛金属，带柔和渐变反光，内圈为深石墨色，反光微弱。外圈右侧有一条细竖缝。戒指上沿与标题下缘略微重叠，从字母后方穿过。
+柔和的影棚漫射光从左上方照来，在纸面右下方投出淡淡的软阴影。
+底部居中排两行浅灰色无衬线小字，第一行用极小的大写字母写「A CONCEPT BY HEYPCB」，第二行写「A flex circuit wrapped in titanium.」。
+不要导航栏、标志或其他物件，画面简洁精致。
+```
+
+</details>
+
+试试把戒指换成手表，标题改为「Orbit. Watch」，保留 Watch 的斜体，让表圈上沿藏在字母后面。记得替换底部两行署名。
+
+[@justinplaygame](https://x.com/justinplaygame/status/2134761467333484557) · 根据视频首帧反写 · OpenAI ImageGen 英文版预览 · 中文译文待试
+
+[改法与验收](gallery/003-aura-ring/README.zh-CN.md) · [回目录](#cases)
+
+<a id="case-004"></a>
+
+## 004 · 复古海报 · 让一道报纸折痕穿过大标题
+
+折痕把「long」轻轻折弯。再加上毛纸边和深浅不一的油墨，海报就像从报纸上撕下来的整版广告。　**海报 · 3∶4**
+
+![木桌上摊开一张深灰色报纸，横折痕穿过四行白色大标题](gallery/004-newsprint/preview.jpg)
+
+<details>
+<summary>展开完整 Prompt</summary>
+
+```text
+拍一张写实的竖版 3:4 俯拍照片。一张整版报纸广告摊开在暖浅棕色木桌上，木纹清晰。从正上方拍摄，报纸占据画面大部分，上下白色纸边略有撕裂、参差不齐，左右留窄白边。
+整版广告铺满深炭灰色，能看见新闻纸颗粒、斑驳油墨、细小划痕和轻微的色调不均。页面中央有一道横向折痕，投下柔和的阴影线，穿过折痕的字母也随纸面轻微弯折。
+所有文字都用白色。
+- 靠近顶部居中排一行小号大写无衬线字「WEEKEND NOTES,」，拉宽字距。
+- 中央用极大的细体几何无衬线字，左对齐分四行排「Design」／「for the」／「long」／「run.」。让折痕穿过标题下半部。
+- 标题下方放白色手写签名，再往下用小号大写无衬线字排两行「STUDIO NOTES」／「CREATIVE DIRECTION」。
+- 灰色版面左下角放小写无衬线字标「paper」，右下角放一个白色小二维码。
+柔和的自然日光，中性色调，纪实摄影质感。不要其他文字、政治口号或人物。
+```
+
+</details>
+
+把标题按行写成「Take」／「the」／「scenic」／「route.」，让折痕穿过第三行。替换署名，发布前换上自己测过的二维码。
+
+[@alexandr_wang](https://x.com/alexandr_wang/status/1881679669176746039) · 根据照片反写，另拟文案 · OpenAI ImageGen 英文版预览 · 中文译文待试
+
+[改法与验收](gallery/004-newsprint/README.zh-CN.md) · [回目录](#cases)
 
 下载仓库后，用浏览器打开 [index.zh-CN.html](index.zh-CN.html) 即可筛选场景和复制 Prompt。

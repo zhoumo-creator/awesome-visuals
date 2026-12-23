@@ -18,7 +18,7 @@ I turn those details into **prompts** you can try. Where possible, I put two ver
 
 ## What do you want to make?
 
-[Article cover 001](#case-001) · [Video intro 002](#case-002) · [All examples](gallery/README.md)
+[Article cover 001](#case-001) · [Video intro 002](#case-002) · [Product demo 003](#case-003) · [Retro poster 004](#case-004) · [All examples](gallery/README.md)
 
 <a id="case-001"></a>
 
@@ -68,5 +68,64 @@ Replace [hello.] with “What’s next?” For a longer title, hold for 1.5 seco
 Awesome Visuals · Prompt written from the example · Code demo · Prompt untested
 
 [Play MP4](gallery/002-hello/hello.mp4) · [Animation source](gallery/002-hello/animation.html) · [Customize and check](gallery/002-hello/README.md) · [Back to examples](#cases)
+
+<a id="case-003"></a>
+
+## 003 · Product demo · Tuck the Aura Ring behind the title
+
+The rim meets the italic R. That small overlap gives a still opening frame depth before anything moves.　**Opening frame · 16∶9**
+
+![A brushed titanium ring overlaps the serif title on warm paper](gallery/003-aura-ring/preview.jpg)
+
+<details>
+<summary>Show full prompt</summary>
+
+```text
+A restrained hardware product poster, landscape 16:9, like the opening frame of a product film.
+Background: warm off-white paper (#F4F2EC) with a very fine, subtle paper-fiber texture, evenly lit, no vignette, lots of empty space.
+Title: large high-contrast serif type centered in the upper third, reading "Aura Ring" in near-black. "Aura" in roman serif, "Ring" in italic serif, with a period after "Aura". The letterforms are elegant and editorial, similar to a modern Didone/transitional serif.
+Subject: a single 3D-rendered titanium smart ring, centered, tilted about 35 degrees and seen from slightly above, so the oval opening faces the upper left. The outer band is brushed satin titanium, silver-gray with soft gradient reflections; the inner band is dark graphite with faint reflections. A thin vertical seam line runs across the outer band on the right side. The top edge of the ring slightly overlaps and passes behind the lower part of the title letters.
+Lighting: soft, diffused studio light from the upper left, gentle soft shadow cast to the lower right of the ring on the paper.
+Bottom center: two small lines of light gray sans-serif text: "A CONCEPT BY HEYPCB" in tiny uppercase, and below it "A flex circuit wrapped in titanium."
+No navigation bar, no logos, no other objects. Clean, minimal, premium.
+```
+
+</details>
+
+Try a watch titled “Orbit. Watch” with Watch in italics. Replace both credit lines and keep the rim just behind the letters.
+
+[@justinplaygame](https://x.com/justinplaygame/status/2134761467333484557) · Prompt reconstructed from the opening frame · OpenAI ImageGen preview · English prompt
+
+[Customize and check](gallery/003-aura-ring/README.md) · [Back to examples](#cases)
+
+<a id="case-004"></a>
+
+## 004 · Retro poster · Run a fold through a newsprint headline
+
+A crease bends the word “long.” Rough paper edges and uneven ink make a digital poster feel like a full-page newspaper ad.　**Poster · 3∶4**
+
+![A white four-line headline on folded charcoal newsprint on a wooden table](gallery/004-newsprint/preview.jpg)
+
+<details>
+<summary>Show full prompt</summary>
+
+```text
+A realistic overhead photograph, portrait 3:4, of a full-page newspaper advertisement spread open on a warm light-brown wooden table with visible wood grain. The newspaper page fills most of the frame, seen from directly above, with slightly uneven, torn white paper edges at the top and bottom and narrow white margins on the left and right.
+The advertisement itself is a solid dark charcoal-gray full-page panel with visible newsprint grain, mottled ink texture, faint scratches and slightly uneven tone. A horizontal fold crease runs across the middle of the page, casting a soft shadow line, and the letters that cross the crease are slightly bent by the fold.
+Typography, all in white:
+- Near the top, a small centered line of uppercase, widely letter-spaced sans-serif: "WEEKEND NOTES,"
+- In the center, a very large light-weight geometric sans-serif headline, stacked and left-aligned on four lines: "Design" / "for the" / "long" / "run." The fold crease crosses the lower part of the headline.
+- Below the headline, a white handwritten signature scribble, and under it two small lines of white uppercase sans-serif: "STUDIO NOTES" / "CREATIVE DIRECTION".
+- At the bottom left of the gray panel, a small lowercase sans-serif wordmark "paper"; at the bottom right, a small white QR code.
+Soft natural daylight, neutral color, documentary photo feel. No other text, no political slogans, no people.
+```
+
+</details>
+
+Write the headline one line at a time, e.g. “Take” / “the” / “scenic” / “route.” Place the crease across line three. Replace the signature and use your own tested QR code.
+
+[@alexandr_wang](https://x.com/alexandr_wang/status/1881679669176746039) · Prompt reconstructed from the photo with new copy · OpenAI ImageGen preview · English prompt
+
+[Customize and check](gallery/004-newsprint/README.md) · [Back to examples](#cases)
 
 Download the repository and open [index.html](index.html) in a browser to filter examples and copy prompts.

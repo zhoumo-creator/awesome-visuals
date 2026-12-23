@@ -1,0 +1,30 @@
+{
+  "preview": "preview.jpg",
+  "author": "@justinplaygame",
+  "source": "https://x.com/justinplaygame/status/2134761467333484557",
+  "featured": true,
+  "en": {
+    "scene": "Product demo",
+    "title": "Tuck the Aura Ring behind the title",
+    "effect": "The rim meets the italic R. That small overlap gives a still opening frame depth before anything moves.",
+    "format": "Opening frame · 16∶9",
+    "label": "A brushed titanium ring overlaps the serif title on warm paper",
+    "prompt": "A restrained hardware product poster, landscape 16:9, like the opening frame of a product film.\nBackground: warm off-white paper (#F4F2EC) with a very fine, subtle paper-fiber texture, evenly lit, no vignette, lots of empty space.\nTitle: large high-contrast serif type centered in the upper third, reading \"Aura Ring\" in near-black. \"Aura\" in roman serif, \"Ring\" in italic serif, with a period after \"Aura\". The letterforms are elegant and editorial, similar to a modern Didone/transitional serif.\nSubject: a single 3D-rendered titanium smart ring, centered, tilted about 35 degrees and seen from slightly above, so the oval opening faces the upper left. The outer band is brushed satin titanium, silver-gray with soft gradient reflections; the inner band is dark graphite with faint reflections. A thin vertical seam line runs across the outer band on the right side. The top edge of the ring slightly overlaps and passes behind the lower part of the title letters.\nLighting: soft, diffused studio light from the upper left, gentle soft shadow cast to the lower right of the ring on the paper.\nBottom center: two small lines of light gray sans-serif text: \"A CONCEPT BY HEYPCB\" in tiny uppercase, and below it \"A flex circuit wrapped in titanium.\"\nNo navigation bar, no logos, no other objects. Clean, minimal, premium.",
+    "replace": "Try a watch titled “Orbit. Watch” with Watch in italics. Replace both credit lines and keep the rim just behind the letters.",
+    "origin": "Prompt reconstructed from the opening frame",
+    "status": "OpenAI ImageGen preview · English prompt",
+    "notes": "Check the title at phone size. In this preview the rim meets the R but partially covers the period. Leave a little more room around the punctuation if it matters to the name.\n\nThe original Grok Bot test used the English prompt once without a reference image (1280 × 720). The paper and brushed metal came through, but the ring sat below the title and faced the viewer more directly. An extra comma appeared after HEYPCB."
+  },
+  "zh-CN": {
+    "scene": "产品演示",
+    "title": "让 Aura Ring 从标题后面探出来",
+    "effect": "戒指上沿与斜体 R 交叠。产品还没动，开场画面就有了前后层次。",
+    "format": "开场静帧 · 16∶9",
+    "label": "米白纸面上，钛金属戒指与衬线标题相叠",
+    "prompt": "制作一张克制的硬件产品海报，横版 16:9，像产品短片的第一帧。\n背景用暖米白色纸张（#F4F2EC），带极细的纸纤维纹理。光线均匀，无暗角，大量留白。\n在画面上方三分之一处居中排近黑色大标题「Aura. Ring」。用笔画粗细对比强烈的衬线字，接近现代迪多体或过渡型衬线体。「Aura」用正体，后加句点，「Ring」用斜体。\n中央只放一只 3D 渲染的钛金属智能戒指，倾斜约 35 度，略微俯视，椭圆开口朝左上方。外圈为银灰色缎面拉丝钛金属，带柔和渐变反光，内圈为深石墨色，反光微弱。外圈右侧有一条细竖缝。戒指上沿与标题下缘略微重叠，从字母后方穿过。\n柔和的影棚漫射光从左上方照来，在纸面右下方投出淡淡的软阴影。\n底部居中排两行浅灰色无衬线小字，第一行用极小的大写字母写「A CONCEPT BY HEYPCB」，第二行写「A flex circuit wrapped in titanium.」。\n不要导航栏、标志或其他物件，画面简洁精致。",
+    "replace": "试试把戒指换成手表，标题改为「Orbit. Watch」，保留 Watch 的斜体，让表圈上沿藏在字母后面。记得替换底部两行署名。",
+    "origin": "根据视频首帧反写",
+    "status": "OpenAI ImageGen 英文版预览 · 中文译文待试",
+    "notes": "把图缩到手机大小，检查标题能否读全。这张预览中，戒指上沿与 R 交叠，也遮住了一部分句点。如果标点是产品名的一部分，可以给它多留一点空间。\n\n据 Grok Bot 实测记录，英文 Prompt 无参考图生成一次（1280 × 720）。纸纹与金属质感接近原作，但戒指落在标题下方，角度偏正，HEYPCB 末尾还多了一个逗号。"
+  }
+}

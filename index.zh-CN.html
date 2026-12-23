@@ -34,7 +34,8 @@ figure{margin:0}figcaption{text-align:center;font-size:13px;margin-top:7px;font-
 small{font-size:12px;display:block;margin-top:13px;color:#67646a}small a{font-size:inherit}
 .meta{gap:9px}footer{gap:14px}
 details{margin-top:10px;font-size:14px;color:#504d58}summary{cursor:pointer}
-article{scroll-margin-top:12px}.prompt{font-size:15px;margin:12px 0 15px}
+article{scroll-margin-top:12px}.prompt{font-size:15px;margin:12px 0 15px;max-height:14em;overflow:auto;overflow-wrap:anywhere}
+.single img{aspect-ratio:auto;max-height:560px}
 @media(min-width:1000px){.pair{gap:13px}}
 @media(max-width:500px){nav{gap:6px}nav button{padding:5px 10px}nav a{font-size:13px}}
 </style>
@@ -47,7 +48,7 @@ article{scroll-margin-top:12px}.prompt{font-size:15px;margin:12px 0 15px}
 <p>有时候，让我收藏一整条视频的，只有一秒。片头的字一出来，画面忽然停了一拍。我会忍不住倒回去看。要是把这一拍用在产品演示里，能不能让人刚好看清最关键的那一步？</p>
 <p><strong>我偏爱动感和复古，也喜欢一切让我眼前一亮的画面。</strong> 一行像要跳出画框的字，旧杂志封面上细细的印刷颗粒，或是两种我从没想过能搭在一起的亮色。</p>
 <p>我把这些细节拆成能直接用的 <strong>Prompt</strong>，尽量让两个版本只差一处，方便你看清效果。挑个场景，复制提示词，把方括号里的内容换成自己的。也可以用 <a href="skills/visual-breakdown/SKILL.zh-CN.md">Claude Skill</a> 拆解你收藏的图片和视频。</p></details></div>
-<nav aria-label="按用途筛选"><button type="button" data-scene="" aria-pressed="true">全部</button><button type="button" data-scene="文章封面" aria-pressed="false">文章封面</button><button type="button" data-scene="视频开场" aria-pressed="false">视频开场</button><a href="skills/visual-breakdown/SKILL.zh-CN.md">视觉拆解 Skill ↗</a></nav>
+<nav aria-label="按用途筛选"><button type="button" data-scene="" aria-pressed="true">全部</button><button type="button" data-scene="文章封面" aria-pressed="false">文章封面</button><button type="button" data-scene="视频开场" aria-pressed="false">视频开场</button><button type="button" data-scene="产品演示" aria-pressed="false">产品演示</button><button type="button" data-scene="复古海报" aria-pressed="false">复古海报</button><a href="skills/visual-breakdown/SKILL.zh-CN.md">视觉拆解 Skill ↗</a></nav>
 <article id="case-001" data-scene="文章封面">
 <div class="pair"><figure><a href="gallery/001-bloom/flat.png"><img src="gallery/001-bloom/flat.png" alt="无阴影"></a><figcaption>无阴影</figcaption></figure><figure><a href="gallery/001-bloom/cover.png"><img src="gallery/001-bloom/cover.png" alt="蓝色硬阴影"></a><figcaption>蓝色硬阴影</figcaption></figure></div>
 <section><div class="meta"><b>001</b>文章封面　SVG · 4∶3</div>
@@ -64,7 +65,40 @@ article{scroll-margin-top:12px}.prompt{font-size:15px;margin:12px 0 15px}
 <footer><button type="button" aria-live="polite">复制 Prompt</button><span><a href="gallery/002-hello/hello.mp4">播放 MP4</a> · <a href="gallery/002-hello/animation.html">动画源文件</a></span></footer>
 <details><summary>怎么改成自己的内容？</summary>把 [hello.] 换成「然后呢？」。长标题可将停顿改为 1.5 秒，总长改为 3.5 秒。<br>用浏览器打开动画源文件，给地址末尾加上 ?pause=0 可看连续版。两版总长均为 3 秒。比较标题完整露出的时间，停顿版应能从容读完一个短词。</details>
 <small>Awesome Visuals · 根据画面反写 · 代码演示 · Prompt 待试</small></section></article>
-<aside>选一个场景，复制 Prompt，换掉方括号里的内容。点图可看大图。</aside>
+<article id="case-003" data-scene="产品演示">
+<div class="single"><figure><a href="gallery/003-aura-ring/preview.jpg"><img src="gallery/003-aura-ring/preview.jpg" alt="米白纸面上，钛金属戒指与衬线标题相叠"></a><figcaption>米白纸面上，钛金属戒指与衬线标题相叠</figcaption></figure></div>
+<section><div class="meta"><b>003</b>产品演示　开场静帧 · 16∶9</div>
+<h2>让 Aura Ring 从标题后面探出来</h2><p>戒指上沿与斜体 R 交叠。产品还没动，开场画面就有了前后层次。</p>
+<div class="prompt" style="white-space:pre-wrap">制作一张克制的硬件产品海报，横版 16:9，像产品短片的第一帧。
+背景用暖米白色纸张（#F4F2EC），带极细的纸纤维纹理。光线均匀，无暗角，大量留白。
+在画面上方三分之一处居中排近黑色大标题「Aura. Ring」。用笔画粗细对比强烈的衬线字，接近现代迪多体或过渡型衬线体。「Aura」用正体，后加句点，「Ring」用斜体。
+中央只放一只 3D 渲染的钛金属智能戒指，倾斜约 35 度，略微俯视，椭圆开口朝左上方。外圈为银灰色缎面拉丝钛金属，带柔和渐变反光，内圈为深石墨色，反光微弱。外圈右侧有一条细竖缝。戒指上沿与标题下缘略微重叠，从字母后方穿过。
+柔和的影棚漫射光从左上方照来，在纸面右下方投出淡淡的软阴影。
+底部居中排两行浅灰色无衬线小字，第一行用极小的大写字母写「A CONCEPT BY HEYPCB」，第二行写「A flex circuit wrapped in titanium.」。
+不要导航栏、标志或其他物件，画面简洁精致。</div>
+<footer><button type="button" aria-live="polite">复制 Prompt</button><span></span></footer>
+<details><summary>怎么改成自己的内容？</summary>试试把戒指换成手表，标题改为「Orbit. Watch」，保留 Watch 的斜体，让表圈上沿藏在字母后面。记得替换底部两行署名。<br>把图缩到手机大小，检查标题能否读全。这张预览中，戒指上沿与 R 交叠，也遮住了一部分句点。如果标点是产品名的一部分，可以给它多留一点空间。
+
+据 Grok Bot 实测记录，英文 Prompt 无参考图生成一次（1280 × 720）。纸纹与金属质感接近原作，但戒指落在标题下方，角度偏正，HEYPCB 末尾还多了一个逗号。</details>
+<small><a href="https://x.com/justinplaygame/status/2134761467333484557">@justinplaygame</a> · 根据视频首帧反写 · OpenAI ImageGen 英文版预览 · 中文译文待试</small></section></article>
+<article id="case-004" data-scene="复古海报">
+<div class="single"><figure><a href="gallery/004-newsprint/preview.jpg"><img src="gallery/004-newsprint/preview.jpg" alt="木桌上摊开一张深灰色报纸，横折痕穿过四行白色大标题"></a><figcaption>木桌上摊开一张深灰色报纸，横折痕穿过四行白色大标题</figcaption></figure></div>
+<section><div class="meta"><b>004</b>复古海报　海报 · 3∶4</div>
+<h2>让一道报纸折痕穿过大标题</h2><p>折痕把「long」轻轻折弯。再加上毛纸边和深浅不一的油墨，海报就像从报纸上撕下来的整版广告。</p>
+<div class="prompt" style="white-space:pre-wrap">拍一张写实的竖版 3:4 俯拍照片。一张整版报纸广告摊开在暖浅棕色木桌上，木纹清晰。从正上方拍摄，报纸占据画面大部分，上下白色纸边略有撕裂、参差不齐，左右留窄白边。
+整版广告铺满深炭灰色，能看见新闻纸颗粒、斑驳油墨、细小划痕和轻微的色调不均。页面中央有一道横向折痕，投下柔和的阴影线，穿过折痕的字母也随纸面轻微弯折。
+所有文字都用白色。
+- 靠近顶部居中排一行小号大写无衬线字「WEEKEND NOTES,」，拉宽字距。
+- 中央用极大的细体几何无衬线字，左对齐分四行排「Design」／「for the」／「long」／「run.」。让折痕穿过标题下半部。
+- 标题下方放白色手写签名，再往下用小号大写无衬线字排两行「STUDIO NOTES」／「CREATIVE DIRECTION」。
+- 灰色版面左下角放小写无衬线字标「paper」，右下角放一个白色小二维码。
+柔和的自然日光，中性色调，纪实摄影质感。不要其他文字、政治口号或人物。</div>
+<footer><button type="button" aria-live="polite">复制 Prompt</button><span></span></footer>
+<details><summary>怎么改成自己的内容？</summary>把标题按行写成「Take」／「the」／「scenic」／「route.」，让折痕穿过第三行。替换署名，发布前换上自己测过的二维码。<br>检查画面是否只有一道横折痕，最细的笔画是否仍然清楚。预览里「long」随折痕弯曲，整词依然可读。右下角的二维码仅作装饰。
+
+据 Grok Bot 实测记录，英文 Prompt 无参考图生成一次（864 × 1152）。标题拼写正确，但多出竖折痕，字形偏圆，签名潦草，也少了原图的报头和叠页边。想让它更像一整份报纸，可以明确要求左边露出几层错开的纸页。</details>
+<small><a href="https://x.com/alexandr_wang/status/1881679669176746039">@alexandr_wang</a> · 根据照片反写，另拟文案 · OpenAI ImageGen 英文版预览 · 中文译文待试</small></section></article>
+<aside>点图可看大图。展开「怎么改成自己的内容？」查看可替换的细节。</aside>
 </main>
 <script>
 const filters=document.querySelectorAll('nav button');
