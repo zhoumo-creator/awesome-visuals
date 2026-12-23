@@ -170,6 +170,8 @@ def build_language(lang, cases):
         block = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", esc(block))
         block = block.replace(f"[Claude Skill](skills/visual-breakdown/{skill_name})",
                               f'<a href="skills/visual-breakdown/{skill_name}">Claude Skill</a>')
+        block = re.sub(r"\[([^\]]+)\]\((https://github\.com/[\w.-]+/[\w.-]+/issues/new)\)",
+                       r'<a href="\2">\1</a>', block)
         paragraphs.append(f"<p>{block}</p>")
     page = page.replace('__INTRO__','\n'.join(paragraphs))
     outputs[root/html_name] = page.replace('__FILTERS__',filters).replace('__CASES__','\n'.join(html_case(*row, lang) for row in cases))
