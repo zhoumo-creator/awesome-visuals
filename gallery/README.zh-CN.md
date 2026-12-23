@@ -19,3 +19,7 @@
 ## 复古海报
 
 - [004 · 让一道报纸折痕穿过大标题](004-newsprint/README.zh-CN.md)　海报 · 3∶4 · OpenAI ImageGen 英文版预览 · 中文译文待试
+
+## 像素风拼装模板
+
+- [005 · 九十年代的胡同清晨](005-pixel-art-builder/README.zh-CN.md)　PNG · 3∶2 · OpenAI ImageGen · 中文原文已实测

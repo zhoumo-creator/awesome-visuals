@@ -1,0 +1,41 @@
+{
+  "before": "scanlines.png",
+  "preview": "clean.png",
+  "author": "Awesome Visuals",
+  "source": "",
+  "featured": true,
+  "en": {
+    "scene": "Pixel Art Builder",
+    "title": "A morning in a 1990s hutong",
+    "effect": "Scanlines give the courtyard the glow of an old TV. In the clean edit, the window lattice and the steam above the mug stand out.",
+    "format": "PNG · 3∶2",
+    "before_label": "With scanlines · Original generation",
+    "label": "Without scanlines · AI edit",
+    "prompt": "Pixel art, 8-bit look, low-resolution mosaic texture.\nSaturated retro palette, mainly red and indigo, with scanline noise.\nAn old hutong at dawn, medium shot, straight on. Faded Spring Festival couplets on gray brick walls,\nwarm light through wooden lattice windows, a cargo tricycle loaded with baskets of Chinese cabbage.\nCool shafts of light fall through a skylight. Rim light traces the figures against deep, high-contrast shadows.\nA warm, slightly nostalgic atmosphere, set in the 1990s.",
+    "replace": "For a launch graphic, swap the cabbage cart for a demo kiosk and leave one side clear for your headline. Use the five-part template below to change the scene.",
+    "origin": "Adapted from a five-part Chinese prompt template",
+    "status": "OpenAI ImageGen · Chinese prompt tested · English translation untested",
+    "links": {
+      "Five-part template + examples": "builder.md",
+      "中文模板": "builder.zh-CN.md"
+    },
+    "notes": "Zoom in on the blue bricks and the window. The left image came from the Chinese prompt. The right image is an edit of the left. The model also redrew parts of the faces and brickwork, so the pair shows a visual direction rather than a pixel-perfect filter test. For a product graphic, check any lettering before publishing. The cart even has its own name painted on the side."
+  },
+  "zh-CN": {
+    "scene": "像素风拼装模板",
+    "title": "九十年代的胡同清晨",
+    "effect": "横向扫描线让小院像老电视里的画面。去掉扫描线，木窗格和搪瓷杯上方的热气更清楚。",
+    "format": "PNG · 3∶2",
+    "before_label": "有扫描线 · 首次生成",
+    "label": "无扫描线 · AI 改图",
+    "prompt": "像素艺术风格，8位像素质感，低分辨率马赛克纹理，\n高饱和复古色系，红与靛蓝主色，加入扫描线噪点效果。\n清晨老胡同，中景，正视角，青砖墙贴褪色春联，\n木格窗透出暖光，三轮板车装白菜筐。\n天窗漏下冷色光束，人物轮廓光勾勒，\n强对比暗部。营造出温馨且略带怀旧的氛围，\n时间设定为上世纪九十年代。",
+    "replace": "做新品发布图时，可以把白菜车换成产品体验台，在一侧给标题留白。下方的五模块模板里还有其他场景可以套用。",
+    "origin": "整理自中文五模块拼装模板",
+    "status": "OpenAI ImageGen · 中文原文已实测",
+    "links": {
+      "五模块模板和场景示例": "builder.zh-CN.md",
+      "English template": "builder.md"
+    },
+    "notes": "点开大图，看看窗格和青砖墙。左图由上面的中文原文生成，右图基于左图去除扫描线。改图时模型也重绘了部分人物表情和砖纹，两图适合比较整体观感。发布前还要留意模型添加的文字，比如车身上凭空多出的「三轮板车」四个字。"
+  }
+}

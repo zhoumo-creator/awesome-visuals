@@ -48,7 +48,7 @@ article{scroll-margin-top:12px}.prompt{font-size:15px;margin:12px 0 15px;max-hei
 <p>有时候，让我收藏一整条视频的，只有一秒。片头的字一出来，画面忽然停了一拍。我会忍不住倒回去看。要是把这一拍用在产品演示里，能不能让人刚好看清最关键的那一步？</p>
 <p>我把这些细节拆成能直接用的 <strong>Prompt</strong>，尽量让两个版本只差一处，方便你看清效果。想把网页和产品做得更好，做一份漂亮的 PPT，或是创作一支独树一帜的视频，都可以挑个场景，复制提示词，换成自己的内容。你也可以用 <a href="skills/visual-breakdown/SKILL.zh-CN.md">Claude Skill</a> 拆解自己的收藏。</p>
 <p><strong>我也想在这里认识一起做东西的伙伴。</strong> 如果你也做产品、做 GTM，或是对画面很挑剔，想用它讲好一个故事，欢迎<a href="https://github.com/zhoumo-creator/awesome-visuals-skills-prompt/issues/new">分享一个让你反复回看的画面</a>。哪个细节打动了你？你想把它用在哪儿？我们可以一起试试。</p></details></div>
-<nav aria-label="按用途筛选"><button type="button" data-scene="" aria-pressed="true">全部</button><button type="button" data-scene="文章封面" aria-pressed="false">文章封面</button><button type="button" data-scene="视频开场" aria-pressed="false">视频开场</button><button type="button" data-scene="产品演示" aria-pressed="false">产品演示</button><button type="button" data-scene="复古海报" aria-pressed="false">复古海报</button><a href="skills/visual-breakdown/SKILL.zh-CN.md">视觉拆解 Skill ↗</a></nav>
+<nav aria-label="按用途筛选"><button type="button" data-scene="" aria-pressed="true">全部</button><button type="button" data-scene="文章封面" aria-pressed="false">文章封面</button><button type="button" data-scene="视频开场" aria-pressed="false">视频开场</button><button type="button" data-scene="产品演示" aria-pressed="false">产品演示</button><button type="button" data-scene="复古海报" aria-pressed="false">复古海报</button><button type="button" data-scene="像素风拼装模板" aria-pressed="false">像素风拼装模板</button><a href="skills/visual-breakdown/SKILL.zh-CN.md">视觉拆解 Skill ↗</a></nav>
 <article id="case-001" data-scene="文章封面">
 <div class="pair"><figure><a href="gallery/001-bloom/flat.png"><img src="gallery/001-bloom/flat.png" alt="无阴影"></a><figcaption>无阴影</figcaption></figure><figure><a href="gallery/001-bloom/cover.png"><img src="gallery/001-bloom/cover.png" alt="蓝色硬阴影"></a><figcaption>蓝色硬阴影</figcaption></figure></div>
 <section><div class="meta"><b>001</b>文章封面　SVG · 4∶3</div>
@@ -98,6 +98,20 @@ article{scroll-margin-top:12px}.prompt{font-size:15px;margin:12px 0 15px;max-hei
 
 据 Grok Bot 实测记录，英文 Prompt 无参考图生成一次（864 × 1152）。标题拼写正确，但多出竖折痕，字形偏圆，签名潦草，也少了原图的报头和叠页边。想让它更像一整份报纸，可以明确要求左边露出几层错开的纸页。</details>
 <small><a href="https://x.com/alexandr_wang/status/1881679669176746039">@alexandr_wang</a> · 根据照片反写，另拟文案 · OpenAI ImageGen 英文版预览 · 中文译文待试</small></section></article>
+<article id="case-005" data-scene="像素风拼装模板">
+<div class="pair"><figure><a href="gallery/005-pixel-art-builder/scanlines.png"><img src="gallery/005-pixel-art-builder/scanlines.png" alt="有扫描线 · 首次生成"></a><figcaption>有扫描线 · 首次生成</figcaption></figure><figure><a href="gallery/005-pixel-art-builder/clean.png"><img src="gallery/005-pixel-art-builder/clean.png" alt="无扫描线 · AI 改图"></a><figcaption>无扫描线 · AI 改图</figcaption></figure></div>
+<section><div class="meta"><b>005</b>像素风拼装模板　PNG · 3∶2</div>
+<h2>九十年代的胡同清晨</h2><p>横向扫描线让小院像老电视里的画面。去掉扫描线，木窗格和搪瓷杯上方的热气更清楚。</p>
+<div class="prompt" style="white-space:pre-wrap">像素艺术风格，8位像素质感，低分辨率马赛克纹理，
+高饱和复古色系，红与靛蓝主色，加入扫描线噪点效果。
+清晨老胡同，中景，正视角，青砖墙贴褪色春联，
+木格窗透出暖光，三轮板车装白菜筐。
+天窗漏下冷色光束，人物轮廓光勾勒，
+强对比暗部。营造出温馨且略带怀旧的氛围，
+时间设定为上世纪九十年代。</div>
+<footer><button type="button" aria-live="polite">复制 Prompt</button><span><a href="gallery/005-pixel-art-builder/builder.zh-CN.md">五模块模板和场景示例</a> · <a href="gallery/005-pixel-art-builder/builder.md">English template</a></span></footer>
+<details><summary>怎么改成自己的内容？</summary>做新品发布图时，可以把白菜车换成产品体验台，在一侧给标题留白。下方的五模块模板里还有其他场景可以套用。<br>点开大图，看看窗格和青砖墙。左图由上面的中文原文生成，右图基于左图去除扫描线。改图时模型也重绘了部分人物表情和砖纹，两图适合比较整体观感。发布前还要留意模型添加的文字，比如车身上凭空多出的「三轮板车」四个字。</details>
+<small>Awesome Visuals · 整理自中文五模块拼装模板 · OpenAI ImageGen · 中文原文已实测</small></section></article>
 <aside>点图可看大图。展开「怎么改成自己的内容？」查看可替换的细节。</aside>
 </main>
 <script>

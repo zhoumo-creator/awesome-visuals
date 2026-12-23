@@ -19,3 +19,7 @@
 ## Retro poster
 
 - [004 · Run a fold through a newsprint headline](004-newsprint/README.md)　Poster · 3∶4 · OpenAI ImageGen preview · English prompt
+
+## Pixel Art Builder
+
+- [005 · A morning in a 1990s hutong](005-pixel-art-builder/README.md)　PNG · 3∶2 · OpenAI ImageGen · Chinese prompt tested · English translation untested

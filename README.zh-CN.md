@@ -18,7 +18,7 @@
 
 ## 你想做什么？
 
-[文章封面 001](#case-001) · [视频开场 002](#case-002) · [产品演示 003](#case-003) · [复古海报 004](#case-004) · [全部案例](gallery/README.zh-CN.md)
+[文章封面 001](#case-001) · [视频开场 002](#case-002) · [产品演示 003](#case-003) · [复古海报 004](#case-004) · [像素风拼装模板 005](#case-005) · [全部案例](gallery/README.zh-CN.md)
 
 <a id="case-001"></a>
 
@@ -118,5 +118,31 @@ Awesome Visuals · 根据画面反写 · 代码演示 · Prompt 待试
 [@alexandr_wang](https://x.com/alexandr_wang/status/1881679669176746039) · 根据照片反写，另拟文案 · OpenAI ImageGen 英文版预览 · 中文译文待试
 
 [改法与验收](gallery/004-newsprint/README.zh-CN.md) · [回目录](#cases)
+
+<a id="case-005"></a>
+
+## 005 · 像素风拼装模板 · 九十年代的胡同清晨
+
+横向扫描线让小院像老电视里的画面。去掉扫描线，木窗格和搪瓷杯上方的热气更清楚。　**PNG · 3∶2**
+
+| 有扫描线 · 首次生成 | 无扫描线 · AI 改图 |
+| --- | --- |
+| [![有扫描线 · 首次生成](gallery/005-pixel-art-builder/scanlines.png)](gallery/005-pixel-art-builder/scanlines.png) | [![无扫描线 · AI 改图](gallery/005-pixel-art-builder/clean.png)](gallery/005-pixel-art-builder/clean.png) |
+
+```text
+像素艺术风格，8位像素质感，低分辨率马赛克纹理，
+高饱和复古色系，红与靛蓝主色，加入扫描线噪点效果。
+清晨老胡同，中景，正视角，青砖墙贴褪色春联，
+木格窗透出暖光，三轮板车装白菜筐。
+天窗漏下冷色光束，人物轮廓光勾勒，
+强对比暗部。营造出温馨且略带怀旧的氛围，
+时间设定为上世纪九十年代。
+```
+
+做新品发布图时，可以把白菜车换成产品体验台，在一侧给标题留白。下方的五模块模板里还有其他场景可以套用。
+
+Awesome Visuals · 整理自中文五模块拼装模板 · OpenAI ImageGen · 中文原文已实测
+
+[五模块模板和场景示例](gallery/005-pixel-art-builder/builder.zh-CN.md) · [English template](gallery/005-pixel-art-builder/builder.md) · [改法与验收](gallery/005-pixel-art-builder/README.zh-CN.md) · [回目录](#cases)
 
 下载仓库后，用浏览器打开 [index.zh-CN.html](index.zh-CN.html) 即可筛选场景和复制 Prompt。

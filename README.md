@@ -18,7 +18,7 @@ I turn those details into **prompts** for building better websites and products,
 
 ## What do you want to make?
 
-[Article cover 001](#case-001) · [Video intro 002](#case-002) · [Product demo 003](#case-003) · [Retro poster 004](#case-004) · [All examples](gallery/README.md)
+[Article cover 001](#case-001) · [Video intro 002](#case-002) · [Product demo 003](#case-003) · [Retro poster 004](#case-004) · [Pixel Art Builder 005](#case-005) · [All examples](gallery/README.md)
 
 <a id="case-001"></a>
 
@@ -127,5 +127,35 @@ Write the headline one line at a time, e.g. “Take” / “the” / “scenic�
 [@alexandr_wang](https://x.com/alexandr_wang/status/1881679669176746039) · Prompt reconstructed from the photo with new copy · OpenAI ImageGen preview · English prompt
 
 [Customize and check](gallery/004-newsprint/README.md) · [Back to examples](#cases)
+
+<a id="case-005"></a>
+
+## 005 · Pixel Art Builder · A morning in a 1990s hutong
+
+Scanlines give the courtyard the glow of an old TV. In the clean edit, the window lattice and the steam above the mug stand out.　**PNG · 3∶2**
+
+| With scanlines · Original generation | Without scanlines · AI edit |
+| --- | --- |
+| [![With scanlines · Original generation](gallery/005-pixel-art-builder/scanlines.png)](gallery/005-pixel-art-builder/scanlines.png) | [![Without scanlines · AI edit](gallery/005-pixel-art-builder/clean.png)](gallery/005-pixel-art-builder/clean.png) |
+
+<details>
+<summary>Show full prompt</summary>
+
+```text
+Pixel art, 8-bit look, low-resolution mosaic texture.
+Saturated retro palette, mainly red and indigo, with scanline noise.
+An old hutong at dawn, medium shot, straight on. Faded Spring Festival couplets on gray brick walls,
+warm light through wooden lattice windows, a cargo tricycle loaded with baskets of Chinese cabbage.
+Cool shafts of light fall through a skylight. Rim light traces the figures against deep, high-contrast shadows.
+A warm, slightly nostalgic atmosphere, set in the 1990s.
+```
+
+</details>
+
+For a launch graphic, swap the cabbage cart for a demo kiosk and leave one side clear for your headline. Use the five-part template below to change the scene.
+
+Awesome Visuals · Adapted from a five-part Chinese prompt template · OpenAI ImageGen · Chinese prompt tested · English translation untested
+
+[Five-part template + examples](gallery/005-pixel-art-builder/builder.md) · [中文模板](gallery/005-pixel-art-builder/builder.zh-CN.md) · [Customize and check](gallery/005-pixel-art-builder/README.md) · [Back to examples](#cases)
 
 Download the repository and open [index.html](index.html) in a browser to filter examples and copy prompts.
